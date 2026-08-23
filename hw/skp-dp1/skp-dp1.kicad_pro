@@ -429,7 +429,7 @@
         "uuid": "6ea8866e-c380-42cf-b53f-1e149c2af7a7"
       }
     ],
-    "used_designators": "#PWR1,C1,R1-2,U1-3",
+    "used_designators": "Y1,#PWR1-9,C1-9,R1-4,U1-3",
     "variants": []
   },
   "sheets": [
@@ -456,6 +456,10 @@
     [
       "a9a1a37a-abe7-450f-9b63-afe7e64d1f2e",
       "SPEAKER"
+    ],
+    [
+      "08e8266c-2000-443a-b0b6-c060161d1504",
+      "SPEAKER1"
     ]
   ],
   "text_variables": {},

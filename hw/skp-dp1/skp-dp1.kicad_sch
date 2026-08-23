@@ -16,6 +16,52 @@
 		(uuid "640b53da-ca45-4dba-8790-12fe58dbbd0e")
 	)
 	(sheet
+		(at 193.04 101.6)
+		(size 12.7 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "08e8266c-2000-443a-b0b6-c060161d1504")
+		(property "Sheetname" "SPEAKER1"
+			(at 193.04 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SPEAKER.kicad_sch"
+			(at 193.04 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "skp-dp1"
+				(path "/6ea8866e-c380-42cf-b53f-1e149c2af7a7"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 104.14 129.54)
 		(size 30.48 20.32)
 		(exclude_from_sim no)
