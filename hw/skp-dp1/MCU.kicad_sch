@@ -1870,7 +1870,7 @@
 		)
 		(uuid "bb81fc6a-ac3f-4178-82b1-f6d250dbcd2a")
 	)
-	(text "To-DO\n* connect xtal\n* connect I2C\n* connect buttons"
+	(text "To-DO\n\n* connect i2s"
 		(exclude_from_sim no)
 		(at 156.464 52.832 0)
 		(effects
@@ -1890,17 +1890,6 @@
 			)
 		)
 		(uuid "f40d170d-cf28-4a3d-a0ed-6acf848a5256")
-	)
-	(text "calculate capacitors!"
-		(exclude_from_sim no)
-		(at 263.906 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "f8f2cb6c-322a-4e43-881c-7a69d1c0134b")
 	)
 	(junction
 		(at 247.65 82.55)
@@ -2326,6 +2315,26 @@
 		)
 		(uuid "f4937f13-9367-48a3-aeb7-c82c8d05c414")
 	)
+	(label "OSC_IN"
+		(at 104.14 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0f445e49-4bca-4204-b586-44ccaae3afe4")
+	)
+	(label "I2C_SCL"
+		(at 104.14 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "872e0e7d-1572-461e-b354-ffd04bcbb7b8")
+	)
 	(label "I2C_SCL"
 		(at 240.03 157.48 180)
 		(effects
@@ -2335,6 +2344,16 @@
 			(justify right bottom)
 		)
 		(uuid "8a2bd56f-0e87-4162-bc2f-804c19d7cab7")
+	)
+	(label "I2C_SDA"
+		(at 104.14 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "986e1d17-ba32-4eb6-a8fc-f26e06e7a412")
 	)
 	(label "I2C_SDA"
 		(at 241.3 138.43 180)
@@ -2366,36 +2385,46 @@
 		)
 		(uuid "d17d8705-7bde-48c4-96bc-61ea447c55dc")
 	)
-	(hierarchical_label "BT_ESC"
-		(shape input)
-		(at 64.77 95.25 180)
+	(label "OSC_OUT"
+		(at 104.14 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
+		)
+		(uuid "fc8fa8ab-b9d2-45ff-a307-e9e3f1084dea")
+	)
+	(hierarchical_label "BT_ESC"
+		(shape input)
+		(at 139.7 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
 		)
 		(uuid "029c1532-dfc2-4dd2-ae35-b069713ced5c")
 	)
 	(hierarchical_label "BT_DOWN"
 		(shape input)
-		(at 64.77 78.74 180)
+		(at 139.7 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "48d7e367-d790-4aca-b921-77691461c0a0")
 	)
 	(hierarchical_label "BT_ENTER"
 		(shape input)
-		(at 64.77 87.63 180)
+		(at 139.7 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "49cfaf65-dba7-4e0f-8161-2fed32d60d30")
 	)
@@ -2423,12 +2452,12 @@
 	)
 	(hierarchical_label "BT_UP"
 		(shape input)
-		(at 64.77 68.58 180)
+		(at 139.7 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "bcf22420-976f-4a9c-b116-e692f3b678fa")
 	)
@@ -3323,7 +3352,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22p"
 			(at 234.95 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3550,7 +3579,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b2ac842c-a5a4-459a-8882-efffc218ae7d")
 		(property "Reference" "Y1"
 			(at 234.95 40.6399 90)
@@ -3585,7 +3613,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://img.gme.cz/files/eshop_data/eshop_data/Dokumenty/131-073/dsh.131-073.2.pdf"
 			(at 231.14 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3596,9 +3624,8 @@
 				)
 			)
 		)
-		(property "Description" "8MHz"
-			(at 231.14 41.91 0)
-			(hide yes)
+		(property "Description" "CL = 20p, ESR=60ohm"
+			(at 236.22 33.782 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3883,7 +3910,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22p"
 			(at 251.46 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
