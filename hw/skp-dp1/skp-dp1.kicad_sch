@@ -5,15 +5,15 @@
 	(uuid "6ea8866e-c380-42cf-b53f-1e149c2af7a7")
 	(paper "A4")
 	(lib_symbols)
-	(wire
-		(pts
-			(xy 134.62 86.36) (xy 154.94 86.36)
+	(text "To-DO\n\nconnect MAX\nconnect amplifier"
+		(exclude_from_sim no)
+		(at 163.068 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
 		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "640b53da-ca45-4dba-8790-12fe58dbbd0e")
+		(uuid "97902751-24f2-4ac4-abd8-1160eb805730")
 	)
 	(sheet
 		(at 193.04 101.6)
@@ -185,29 +185,49 @@
 				(justify left)
 			)
 		)
-		(pin "OUT" output
-			(at 134.62 86.36 0)
-			(uuid "f77871c0-24ec-44c6-b4e4-d565d87de726")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "I2C_SCL" output
-			(at 134.62 91.44 0)
+			(at 102.87 100.33 180)
 			(uuid "65ca9e2c-2314-43f4-ae0f-25968ac21f77")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(pin "I2C_SDA" bidirectional
-			(at 134.62 93.98 0)
+			(at 102.87 102.87 180)
 			(uuid "b16e8b09-8f46-402d-94c1-7d62233da204")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_CK" output
+			(at 134.62 87.63 0)
+			(uuid "56103852-34be-4382-9b50-f0f075145dee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_SD" output
+			(at 134.62 91.44 0)
+			(uuid "145c218a-43e5-4cfb-a8e5-d8656c080ff0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_WS" output
+			(at 134.62 95.25 0)
+			(uuid "5d4b3bce-99c5-427a-b18a-a61f1811734e")
 			(effects
 				(font
 					(size 1.27 1.27)

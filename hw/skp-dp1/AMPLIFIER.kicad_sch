@@ -1242,6 +1242,39 @@
 		)
 		(uuid "54fab2f3-064c-404c-82ed-bd4c12c0defd")
 	)
+	(hierarchical_label "I2S_DIN"
+		(shape input)
+		(at 66.04 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "76877220-d611-4e50-8c9d-c3ab18fc8a59")
+	)
+	(hierarchical_label "I2S_BCLK"
+		(shape input)
+		(at 66.04 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9b4d8b23-c607-448e-9baf-5fc77916831f")
+	)
+	(hierarchical_label "I2S_LRCLK"
+		(shape input)
+		(at 66.04 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d09821e8-0820-41c4-98b0-098333b0b45a")
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 50.8 59.69 270)
