@@ -15,6 +15,86 @@
 		)
 		(uuid "97902751-24f2-4ac4-abd8-1160eb805730")
 	)
+	(wire
+		(pts
+			(xy 134.62 85.09) (xy 154.94 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a91e42e-275d-4f34-ab57-3acfefc8a86b")
+	)
+	(wire
+		(pts
+			(xy 147.32 87.63) (xy 147.32 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dc528fe-16e0-4188-9e1c-9052c42b57e5")
+	)
+	(wire
+		(pts
+			(xy 134.62 91.44) (xy 144.78 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "999f821a-2a49-4fe1-b647-9d24329c5f77")
+	)
+	(wire
+		(pts
+			(xy 147.32 90.17) (xy 154.94 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a43ab6fd-7249-4847-a2ea-a367fc395af8")
+	)
+	(wire
+		(pts
+			(xy 144.78 91.44) (xy 144.78 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af8e24de-4bfa-4845-84c6-c4cfae5f54e0")
+	)
+	(wire
+		(pts
+			(xy 134.62 87.63) (xy 147.32 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5967d65-7643-4993-bf3c-99762730a9b9")
+	)
+	(wire
+		(pts
+			(xy 144.78 92.71) (xy 154.94 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e82431cb-e368-481f-8175-971e11d26e59")
+	)
+	(wire
+		(pts
+			(xy 134.62 95.25) (xy 154.94 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e98f3e13-4404-4abb-9c3a-0fb4298bd0d1")
+	)
 	(sheet
 		(at 193.04 101.6)
 		(size 12.7 6.35)
@@ -235,6 +315,16 @@
 				(justify right)
 			)
 		)
+		(pin "SD_RESET" output
+			(at 134.62 85.09 0)
+			(uuid "6738d144-1016-4e30-af00-198084fea61e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "skp-dp1"
 				(path "/6ea8866e-c380-42cf-b53f-1e149c2af7a7"
@@ -245,7 +335,7 @@
 	)
 	(sheet
 		(at 154.94 82.55)
-		(size 16.51 13.97)
+		(size 31.75 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -271,7 +361,7 @@
 			)
 		)
 		(property "Sheetfile" "AMPLIFIER.kicad_sch"
-			(at 154.94 97.1046 0)
+			(at 154.94 111.0746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -281,18 +371,8 @@
 				(justify left top)
 			)
 		)
-		(pin "IN" input
-			(at 154.94 86.36 180)
-			(uuid "a8a9b746-47ff-440f-ad73-1b3ee6a0526e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "OUT_1" output
-			(at 171.45 86.36 0)
+			(at 186.69 86.36 0)
 			(uuid "895691b7-4837-4e03-b2b0-121bd1f529d7")
 			(effects
 				(font
@@ -302,13 +382,53 @@
 			)
 		)
 		(pin "OUT_2" output
-			(at 171.45 90.17 0)
+			(at 186.69 90.17 0)
 			(uuid "1c2bf3e7-1803-4030-af5c-b0b1de46a525")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "I2S_BCLK" input
+			(at 154.94 90.17 180)
+			(uuid "4335b24b-5301-4f4c-a81f-1fee793995f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_DIN" input
+			(at 154.94 92.71 180)
+			(uuid "70eefaed-01ce-441f-9080-3dd2002db760")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_LRCLK" input
+			(at 154.94 95.25 180)
+			(uuid "5c39015f-2ae8-4449-827f-4f8d2d23da94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_MODE" input
+			(at 154.94 85.09 180)
+			(uuid "06abbcd3-39aa-4a3b-9ef9-011b9f5c8ad6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
