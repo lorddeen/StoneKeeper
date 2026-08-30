@@ -5,7 +5,7 @@
 	(uuid "6ea8866e-c380-42cf-b53f-1e149c2af7a7")
 	(paper "A4")
 	(lib_symbols)
-	(text "To-DO\n\nconnect MAX\nconnect amplifier"
+	(text "To-DO\nconnect speakers\nmake pw\nadd i2c display"
 		(exclude_from_sim no)
 		(at 163.068 72.39 0)
 		(effects
@@ -14,6 +14,26 @@
 			)
 		)
 		(uuid "97902751-24f2-4ac4-abd8-1160eb805730")
+	)
+	(wire
+		(pts
+			(xy 104.14 146.05) (xy 88.9 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1478390e-447c-4951-a150-ff2e628f2ce1")
+	)
+	(wire
+		(pts
+			(xy 104.14 138.43) (xy 95.25 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "261abcdd-7340-489a-873f-1e3bfb137292")
 	)
 	(wire
 		(pts
@@ -27,17 +47,67 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 87.63) (xy 147.32 90.17)
+			(xy 95.25 138.43) (xy 95.25 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2dc528fe-16e0-4188-9e1c-9052c42b57e5")
+		(uuid "4d710c9a-8867-4f2e-8a6c-ebc4f944fc7d")
 	)
 	(wire
 		(pts
-			(xy 134.62 91.44) (xy 144.78 91.44)
+			(xy 99.06 142.24) (xy 99.06 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e7f6309-c54e-4fb6-9f20-4373a2f9670f")
+	)
+	(wire
+		(pts
+			(xy 92.71 134.62) (xy 92.71 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "657b0b14-f74e-4a18-82f3-38069d1661e5")
+	)
+	(wire
+		(pts
+			(xy 88.9 146.05) (xy 88.9 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "718d53e3-91eb-48f6-88ae-622f506caedb")
+	)
+	(wire
+		(pts
+			(xy 92.71 88.9) (xy 102.87 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "750b44d1-0549-4c1a-96f8-4a90252cc30d")
+	)
+	(wire
+		(pts
+			(xy 95.25 91.44) (xy 102.87 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f31b24a-55fd-47a3-87de-e2d8c30bc981")
+	)
+	(wire
+		(pts
+			(xy 134.62 91.44) (xy 154.94 91.44)
 		)
 		(stroke
 			(width 0)
@@ -47,27 +117,27 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 90.17) (xy 154.94 90.17)
+			(xy 104.14 142.24) (xy 99.06 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a43ab6fd-7249-4847-a2ea-a367fc395af8")
+		(uuid "baa852eb-cb79-4be0-a4b2-b1d78d735f21")
 	)
 	(wire
 		(pts
-			(xy 144.78 91.44) (xy 144.78 92.71)
+			(xy 104.14 134.62) (xy 92.71 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "af8e24de-4bfa-4845-84c6-c4cfae5f54e0")
+		(uuid "be3a9f6e-8a60-4f30-b356-b9fc5aa28e9e")
 	)
 	(wire
 		(pts
-			(xy 134.62 87.63) (xy 147.32 87.63)
+			(xy 134.62 87.63) (xy 154.94 87.63)
 		)
 		(stroke
 			(width 0)
@@ -77,13 +147,23 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 92.71) (xy 154.94 92.71)
+			(xy 88.9 86.36) (xy 102.87 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e82431cb-e368-481f-8175-971e11d26e59")
+		(uuid "da0c12ac-fb4a-4223-afd0-08547649f89a")
+	)
+	(wire
+		(pts
+			(xy 99.06 93.98) (xy 102.87 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de93bdb6-75e2-4bbe-8cee-a85c3e5d2bd2")
 	)
 	(wire
 		(pts
@@ -94,52 +174,6 @@
 			(type default)
 		)
 		(uuid "e98f3e13-4404-4abb-9c3a-0fb4298bd0d1")
-	)
-	(sheet
-		(at 193.04 101.6)
-		(size 12.7 6.35)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "08e8266c-2000-443a-b0b6-c060161d1504")
-		(property "Sheetname" "SPEAKER1"
-			(at 193.04 100.8884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "SPEAKER.kicad_sch"
-			(at 193.04 108.5346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "skp-dp1"
-				(path "/6ea8866e-c380-42cf-b53f-1e149c2af7a7"
-					(page "7")
-				)
-			)
-		)
 	)
 	(sheet
 		(at 104.14 129.54)
@@ -177,6 +211,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BT_DOWN" output
+			(at 104.14 134.62 180)
+			(uuid "8500287f-a88d-4ca4-acd7-b3c0bbc444b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BT_ENTER" output
+			(at 104.14 138.43 180)
+			(uuid "f855da02-6f49-4f92-8873-57d8652219d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BT_ESC" output
+			(at 104.14 142.24 180)
+			(uuid "b8446896-58bb-40d4-9e5c-fdb36aae5c7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BT_UP" output
+			(at 104.14 146.05 180)
+			(uuid "b75d4a8e-df5f-4b2b-8ee3-1d02d0ed231d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -371,28 +445,8 @@
 				(justify left top)
 			)
 		)
-		(pin "OUT_1" output
-			(at 186.69 86.36 0)
-			(uuid "895691b7-4837-4e03-b2b0-121bd1f529d7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT_2" output
-			(at 186.69 90.17 0)
-			(uuid "1c2bf3e7-1803-4030-af5c-b0b1de46a525")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "I2S_BCLK" input
-			(at 154.94 90.17 180)
+			(at 154.94 87.63 180)
 			(uuid "4335b24b-5301-4f4c-a81f-1fee793995f1")
 			(effects
 				(font
@@ -402,7 +456,7 @@
 			)
 		)
 		(pin "I2S_DIN" input
-			(at 154.94 92.71 180)
+			(at 154.94 91.44 180)
 			(uuid "70eefaed-01ce-441f-9080-3dd2002db760")
 			(effects
 				(font
@@ -435,52 +489,6 @@
 			(project "skp-dp1"
 				(path "/6ea8866e-c380-42cf-b53f-1e149c2af7a7"
 					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 193.04 83.82)
-		(size 12.7 6.35)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "a9a1a37a-abe7-450f-9b63-afe7e64d1f2e")
-		(property "Sheetname" "SPEAKER"
-			(at 193.04 83.1084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "SPEAKER.kicad_sch"
-			(at 193.04 90.7546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "skp-dp1"
-				(path "/6ea8866e-c380-42cf-b53f-1e149c2af7a7"
-					(page "6")
 				)
 			)
 		)

@@ -429,7 +429,7 @@
         "uuid": "6ea8866e-c380-42cf-b53f-1e149c2af7a7"
       }
     ],
-    "used_designators": "J1-3,Y1,#PWR1-26,C1-16,R1-8,U1-4",
+    "used_designators": "SW1-4,J1-3,Y1,#PWR1-39,C1-19,R1-14,U1-4",
     "variants": []
   },
   "sheets": [
@@ -452,14 +452,6 @@
     [
       "39977118-9936-4491-a81e-221222acdda3",
       "CONTROLS"
-    ],
-    [
-      "a9a1a37a-abe7-450f-9b63-afe7e64d1f2e",
-      "SPEAKER"
-    ],
-    [
-      "08e8266c-2000-443a-b0b6-c060161d1504",
-      "SPEAKER1"
     ]
   ],
   "text_variables": {},
